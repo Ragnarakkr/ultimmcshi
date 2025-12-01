@@ -1,0 +1,5 @@
+git clone https://nightly.link/UltimMC/Launcher/workflows/main/develop/mmc-cracked-win32.zip
+cd bridge-remix
+git reset --hard c40116b
+git remote add "custom" https://github.com/Ragnarakkr/ultimmcshi.git 
+git push -u custom
